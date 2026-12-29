@@ -6,6 +6,18 @@
 
 Khitan was the language of the Liao dynasty (907 to 1125). It was written in two scripts, the Large Script and the Small Script, and both are still only partly deciphered. This project works on both: it tests proposed readings and sign values, and it has built models that read the carved signs from photographs of stone rubbings.
 
+## Highlights
+
+| | |
+|---|---|
+| **92.3%** | of small-script signs read right on stones the models had never seen, with photograph and context together |
+| **93%** | on the two clearest of those stones with no text given at all, as with a newly found inscription |
+| **86.4%** | of large-script signs read right on unseen stones |
+| **97%** | right when the context model fills a hidden sign and says it is sure, which it is at one place in three |
+| **162** | places flagged where the photograph seems to show another sign than the typed text, in both scripts |
+| **100,000+** | carved signs located on photographs of rubbings from 34 stones |
+| **762** | tests of readings and sign values logged, 510 of them written down before anything was counted |
+
 ## Where the small script stands
 
 <picture>
@@ -25,18 +37,6 @@ Deciphering a script depends on knowing exactly which signs were carved, and muc
 </picture>
 
 “No text given” is the case of a newly found stone. In the other rows the known text helps to find where each sign sits. [Every score, with its control](RESULTS.md).
-
-## Highlights
-
-| | |
-|---|---|
-| **92.3%** | of small-script signs read right on stones the models had never seen, with photograph and context together |
-| **93%** | on the two clearest of those stones with no text given at all, as with a newly found inscription |
-| **86.4%** | of large-script signs read right on unseen stones |
-| **97%** | right when the context model fills a hidden sign and says it is sure, which it is at one place in three |
-| **162** | places flagged where the photograph seems to show another sign than the typed text, in both scripts |
-| **100,000+** | carved signs located on photographs of rubbings from 34 stones |
-| **762** | tests of readings and sign values logged, 510 of them written down before anything was counted |
 
 ## What is here, and what is not
 
