@@ -6,7 +6,7 @@
 
 The project works in two stages. The first establishes which signs are carved on a stone, and the second tests proposed sound values and readings for those signs.
 
-## Sign recognition
+## Sign Recognition
 
 Computer vision models are trained to recognise Khitan signs in photographs of ink rubbings. Their accuracy is measured on stones that were excluded from training, five in the small script and three in the large script, and each result is examined in three ways:
 
@@ -16,7 +16,7 @@ Computer vision models are trained to recognise Khitan signs in photographs of i
 
 The models are also used to compare typed transcriptions with the stones. Where a model and a transcription disagree, a second automatic check examines the photograph without being told which sign was typed, and items with known answers are included in order to estimate its error rate.
 
-## Sound values and readings
+## Sound Values and Readings
 
 Each proposed value is first compared with the published literature, and existing readings are credited to their authors. A new proposal is then tested as follows:
 

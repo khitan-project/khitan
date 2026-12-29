@@ -1,4 +1,4 @@
-# Dated record
+# Dated Record
 
 These are SHA-256 fingerprints of working files that are not public yet. A fingerprint shows nothing about what a file says. If we publish the file later, anyone can compute its fingerprint and see that the same file existed when this page was published.
 

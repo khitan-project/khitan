@@ -1,12 +1,12 @@
 <p align="center"><a href="https://khitan.org"><img src=".github/assets/banner-public.jpg" alt="Khitan: deciphering the two scripts of the Liao dynasty" width="100%"></a></p>
 
 <p align="center">
-  <a href="https://khitan.org">khitan.org</a> &nbsp; <a href="RESULTS.md">Results</a> &nbsp; <a href="METHOD.md">Method</a> &nbsp; <a href="RECORD.md">Dated record</a> &nbsp; <a href="mailto:info@khitan.org">Contact</a>
+  <a href="https://khitan.org">khitan.org</a> &nbsp; <a href="RESULTS.md">Results</a> &nbsp; <a href="METHOD.md">Method</a> &nbsp; <a href="RECORD.md">Dated Record</a> &nbsp; <a href="mailto:info@khitan.org">Contact</a>
 </p>
 
 Khitan was the language of the Liao dynasty (907 to 1125). It was written in two scripts, the Large Script and the Small Script, and both are still only partly deciphered. This project works on both: it tests proposed readings and sign values, and it has built models that read the carved signs from photographs of stone rubbings.
 
-## Highlights
+## Key Results
 
 | | |
 |---|---|
@@ -18,7 +18,7 @@ Khitan was the language of the Liao dynasty (907 to 1125). It was written in two
 | **100,000+** | carved signs located on photographs of rubbings from 34 stones |
 | **762** | tests of readings and sign values logged, 510 of them written down before anything was counted |
 
-## Where the small script stands
+## Current State of the Small Script
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/coverage-dark.svg">
@@ -27,7 +27,7 @@ Khitan was the language of the Liao dynasty (907 to 1125). It was written in two
 
 191 of the 387 signs have a working sound value. The project is reading 38 epitaphs, about 44,650 undamaged words, and testing each proposed reading against printed editions and photographs of the stones.
 
-## Reading the stones
+## Sign Recognition
 
 Deciphering a script depends on knowing exactly which signs were carved, and much of what survives is worn, damaged or known only through hand copies. Our computer vision models read the signs from photographs of rubbings. These are their scores on stones they never learned from.
 
@@ -38,9 +38,9 @@ Deciphering a script depends on knowing exactly which signs were carved, and muc
 
 “No text given” is the case of a newly found stone. In the other rows the known text helps to find where each sign sits. [Every score, with its control](RESULTS.md).
 
-## What is here, and what is not
+## Repository Contents
 
-| Page | What it holds |
+| Page | Contents |
 |---|---|
 | [`RESULTS.md`](RESULTS.md) | Scores by stone and version, with their controls |
 | [`METHOD.md`](METHOD.md) | How a reading is tested and how a model is scored |
@@ -49,7 +49,7 @@ Deciphering a script depends on knowing exactly which signs were carved, and muc
 
 The texts, translations, sign tables, code and trained models are not here. Many of them follow licensed editions or unpublished work, so they stay in private repositories for now.
 
-## The project
+## Authors and Contact
 
 The Khitan Decipherment Project is by Dennis Crowley and Jonus Goldstein.
 

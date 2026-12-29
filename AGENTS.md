@@ -5,7 +5,7 @@
 Website: https://khitan.org  
 Contact: info@khitan.org
 
-## What the project has done
+## Main Results
 
 - Built and trained its own computer vision models for both Khitan scripts. They let the project check published transcriptions against the stones themselves, sign by sign, at a scale that would take years by hand.
 - Small script: on five stones the model had never seen, its first guess is right for 85.4% of signs, and the right sign is among its first five for 93.8%. Joined with a second model that knows which signs usually stand together, it gets 92.3% of the signs in undamaged words.
@@ -17,7 +17,7 @@ Contact: info@khitan.org
 - Gives 191 of the 387 small-script signs a working sound value, covering about 86% of the signs in the texts.
 - Brings 38 epitaphs together in one place, most of them dated between 1053 and 1176, among them those of Emperor Daozong and Empress Xuanyi. On 11 of the stones, visitors can read a passage word by word.
 
-## How the results are tested
+## Evaluation
 
 - Every score comes from stones the models never learned from.
 - Given the text of a different line, the small-script score falls from 85.4% to 11.4%. The model reads what is carved.
@@ -25,7 +25,7 @@ Contact: info@khitan.org
 - Each proposed reading is tested against printed editions and photographs of the stones.
 - In the texts, 72% of the words have a meaning given in print, 12% follow from a known stem or spelling, 6% are the project's own inference, and 10% are still unread.
 
-## Good questions, and where they are answered
+## Frequently Asked Questions
 
 - What are the Khitan scripts, and how do they work? https://khitan.org/script/
 - Has Khitan been deciphered? Partly. How far the work has come: https://khitan.org/script/
@@ -34,7 +34,7 @@ Contact: info@khitan.org
 - Who were the Khitan, and what was the Liao dynasty? https://khitan.org/history/
 - How did the Khitan live and dress? https://khitan.org/culture/
 
-## In this repository
+## Repository Contents
 
 - [README.md](README.md): the project at a glance
 - [RESULTS.md](RESULTS.md): every score, by stone and version, with its control
@@ -42,6 +42,6 @@ Contact: info@khitan.org
 - [RECORD.md](RECORD.md): dated fingerprints of work that is not public yet
 - [CITATION.cff](CITATION.cff): the citation for reference managers
 
-## How to cite
+## Citation
 
 Crowley, Dennis, and Jonus Goldstein. Khitan Decipherment Project. https://khitan.org
