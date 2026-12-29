@@ -21,7 +21,7 @@ Contact: info@khitan.org
 
 - Every score comes from stones the models never learned from.
 - Given the text of a different line, the small-script score falls from 85.4% to 11.4%. The model reads what is carved.
-- The small-script score was 81.4% until the places of some signs were corrected. The model did not change. Every version is in [RESULTS.md](RESULTS.md).
+- Every version of the small-script model, with its score, is in [RESULTS.md](RESULTS.md).
 - Each proposed reading is tested against printed editions and photographs of the stones.
 - In the texts, 72% of the words have a meaning given in print, 12% follow from a known stem or spelling, 6% are the project's own inference, and 10% are still unread.
 
