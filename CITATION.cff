@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: Khitan Decipherment Project
+message: If you refer to this work, please cite it as below.
+type: dataset
+authors:
+  - family-names: Crowley
+    given-names: Dennis
+  - family-names: Goldstein
+    given-names: Jonus
+url: https://khitan.org
+contact:
+  - name: Khitan Decipherment Project
+    email: info@khitan.org
+date-released: 2026-12-29
