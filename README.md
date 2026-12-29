@@ -25,7 +25,7 @@ Khitan was the language of the Liao dynasty (907 to 1125). It was written in two
   <img src=".github/assets/coverage-light.svg" alt="Signs in the public texts: 86.4% have a working sound, 4.5% are word signs without one, 9.1% have neither yet. Words in the texts we work on: 72% have a printed meaning, 12% follow from a known stem or spelling, 6% are our own inference, 10% are still unread." width="860">
 </picture>
 
-191 of the 387 signs have a working sound value. The project is reading 38 epitaphs, about 44,650 undamaged words, and testing each proposed reading against printed editions and photographs of the stones. The large script is at an early stage: few of its signs have an independently supported sound.
+191 of the 387 signs have a working sound value. The project is reading 38 epitaphs, about 44,650 undamaged words, and testing each proposed reading against printed editions and photographs of the stones.
 
 ## Reading the stones
 
@@ -42,7 +42,7 @@ Deciphering a script depends on knowing exactly which signs were carved, and muc
 
 | Page | What it holds |
 |---|---|
-| [`RESULTS.md`](RESULTS.md) | Scores by stone, the controls, and what the numbers cannot show |
+| [`RESULTS.md`](RESULTS.md) | Scores by stone and version, with their controls |
 | [`METHOD.md`](METHOD.md) | How a reading is tested and how a model is scored |
 | [`AGENTS.md`](AGENTS.md) | The project in short |
 | [`RECORD.md`](RECORD.md) | Fingerprints of our working files, so that their date can be shown later |

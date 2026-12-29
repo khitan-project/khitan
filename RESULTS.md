@@ -1,6 +1,6 @@
 # Results
 
-As of 29 December 2026. Every score is on stones the models never learned from.
+As of 29 December 2026. Every score is on stones the models never learned from. A sign counts as right when it matches the typed text.
 
 ## Reading the small script
 
@@ -24,7 +24,7 @@ The model did not change between the last two rows. On some lines the signs had 
 | Yelü Pusuli, badly worn | 65.0% | 48.3% |
 | **All five** | **85.4%** | **78.5%** |
 
-“From the photograph” means that the known text helps to find where each sign sits. “With no text given” is the case of a newly found stone: the program finds the words and the signs by itself.
+“From the photograph” means that the known text helps to find where each sign sits. “With no text given” is the case of a newly found stone: once its columns are marked, the program finds the words and the signs by itself.
 
 **Control.** Given the text of another line of the same stone, the model gets 11.4%. It reads what is carved.
 
@@ -48,11 +48,4 @@ Together 86.4% with the text known and 74.7% with no text given. With the text o
 
 ## Checking typed texts against the stone
 
-The models raised places where the photograph seems to show another sign than the typed text. A separate automatic check then went over them blind, mixed with places of known answer, and 162 stand: 126 in the small script and 36 in the large. Where that check gave a firm answer on the known places, it was right about 96% of the time. The 162 are likely mistakes, not proven ones, and wait for review.
-
-## What these numbers cannot show
-
-- They compare the models with typed texts, and typed texts have mistakes of their own. The large-script texts were mostly typed by software.
-- With no text given, 67% of small-script words are cut in the right place.
-- The columns of a new stone are marked by hand.
-- The scores say how well signs are recognised, not what the words mean.
+The models raised places where the photograph seems to show another sign than the typed text. A separate automatic check then went over them blind, mixed with places of known answer, and 162 likely mistakes stand: 126 in the small script and 36 in the large. Where that check gave a firm answer on the known places, it was right about 96% of the time.

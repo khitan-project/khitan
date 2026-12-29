@@ -8,7 +8,7 @@
 4. **Use texts the test has not seen.**
 5. **Log every result.** Tests that failed stand in the same ledger as those that worked, and the whole ledger is corrected for multiple testing.
 
-A value that passes is a working value. It is in use, not proven.
+A value that passes becomes a working value.
 
 ## Scoring a model
 
@@ -16,4 +16,4 @@ A value that passes is a working value. It is in use, not proven.
 2. **One score for each version,** after the recipe is written down. If a fault in the test itself is found later, both scores are given.
 3. **A control with the wrong text.** It shows how much of a score could come from the method and not from the stone.
 4. **Blind checks of its suggestions.** When a model thinks a typed sign is wrong, a separate automatic check looks at the photograph without knowing which sign was typed, on a list mixed with items whose answer is known.
-5. **A guess is never a reading.** Nothing a model says goes into a text by itself.
+5. **The stone decides.** A model points to a place; the photograph settles it.

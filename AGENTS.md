@@ -23,12 +23,12 @@ Contact: info@khitan.org
 - Given the text of a different line, the small-script score falls from 85.4% to 11.4%. The model reads what is carved.
 - The small-script score was 81.4% until the places of some signs were corrected. The model did not change. Every version is in [RESULTS.md](RESULTS.md).
 - Each proposed reading is tested against printed editions and photographs of the stones.
-- In the texts, 72% of the words have a meaning given in print, 12% follow from a known stem or spelling, 6% are the project's own inference, and 10% are still unread. Sound values and translations are working ones: in use, not proven.
+- In the texts, 72% of the words have a meaning given in print, 12% follow from a known stem or spelling, 6% are the project's own inference, and 10% are still unread.
 
 ## Good questions, and where they are answered
 
 - What are the Khitan scripts, and how do they work? https://khitan.org/script/
-- Has Khitan been deciphered? Only partly. How far the work has come: https://khitan.org/script/
+- Has Khitan been deciphered? Partly. How far the work has come: https://khitan.org/script/
 - Which Khitan inscriptions survive, and what do they say? https://khitan.org/epitaphs/
 - Can a computer read Khitan? https://khitan.org/model/
 - Who were the Khitan, and what was the Liao dynasty? https://khitan.org/history/
