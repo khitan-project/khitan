@@ -10,7 +10,7 @@ The project works in two stages. The first establishes which signs are carved on
 
 Computer vision models are trained to recognise Khitan signs in photographs of ink rubbings. Their accuracy is measured on stones that were excluded from training, five in the small script and three in the large script. The evaluation includes:
 
-- **A control with the wrong text.** The model is given the text of a different line from the same stone and the same freedom to place it. In the small script, accuracy falls from 85.4% to 11.4%, which shows that the result depends on the carved signs and not on the supplied text.
+- **A control with the wrong text.** The model is given the text of a different line from the same stone and the same freedom to place it. In the small script, accuracy falls from 85.4% to 11.4%, which shows that the result depends on the carved signs and not only on the supplied text.
 - **A test with no text.** The model has to locate the words and signs itself, as it would on a newly discovered inscription.
 - **Full reporting.** If a fault is found in the test procedure, the scores before and after the correction are both given.
 
@@ -25,7 +25,7 @@ Each proposed value is first compared with the published literature, and existin
 3. The proposal is evaluated on texts that were not used to develop it.
 4. The result is entered in a shared ledger, whether or not it supports the proposal, and significance is corrected for multiple testing.
 
-The ledger currently contains 762 tests, of which 510 were preregistered. Values that pass are adopted as working values.
+The ledger currently contains 762 tests, of which 510 were preregistered; the ledger marks which. Values that pass are adopted as working values.
 
 ---
 
