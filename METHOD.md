@@ -20,7 +20,7 @@ A new sound value starts in the library. Scholars have been working on Khitan fo
 
 If nobody has proposed it, we write down the question, and what would count as an answer, before looking at the evidence. That page gets a dated fingerprint, so it can't quietly change later. The method then has to recover sounds that are already settled before we try it on an open one, using texts that played no part in suggesting the idea.
 
-The ledger now holds 762 tests, 510 of them written down this way. The failures stay in it. With enough tries something will always look like a pattern, so every new result is weighed against all the others.
+The ledger now holds 762 tests, 510 of them written down beforehand. The failures stay in it. With enough tries something will always look like a pattern, so every new result is weighed against all the others.
 
 ---
 
