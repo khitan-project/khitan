@@ -4,7 +4,7 @@ As of 29 December 2026. Every score is on stones the models never learned from. 
 
 ## Reading the small script
 
-Five stones, 11,923 signs.
+The small-script model was tested on five stones with 11,923 signs.
 
 | Version | First guess right | In the top five |
 |---|---|---|
@@ -13,7 +13,7 @@ Five stones, 11,923 signs.
 | 3 | 81.4% | 90.2% |
 | 3, with the places of some signs corrected | **85.4%** | **93.8%** |
 
-The model did not change between the last two rows. On some lines the signs had been looked for in the wrong spot.
+The model itself did not change between the last two rows. On some lines the test had looked for the signs in the wrong position, and both scores are reported.
 
 | Stone | From the photograph | With no text given |
 |---|---|---|
@@ -26,25 +26,24 @@ The model did not change between the last two rows. On some lines the signs had 
 
 “From the photograph” means that the known text helps to find where each sign sits. “With no text given” is the case of a newly found stone: once its columns are marked, the program finds the words and the signs by itself.
 
-**Control.** Given the text of another line of the same stone, the model gets 11.4%. It reads what is carved.
+As a control, the model was given the text of another line from the same stone. Its accuracy fell to 11.4%, which shows that the result depends on the carved signs and not only on the supplied text.
 
 ## Reading with context
 
-A second model has learned which signs usually stand together.
+A second model has learned which signs usually stand together. Combined with the photograph, it reads 92.3% of the signs in undamaged words, compared with 85.7% from the photograph alone, and it reads 86.4% of whole words correctly.
 
-- **Joined with the photograph,** it reads 92.3% of the signs in undamaged words, against 85.7% from the photograph alone, and 86.4% of whole words.
-- **On its own,** it can fill a hidden sign from the words around it: 65.1% on the first guess and 85.2% within five, out of 387 signs. At one place in three it says that it is sure, and there it is right 97% of the time (81% in words that no other stone has).
+The context model can also restore a hidden sign from the words around it. Its first guess, out of 387 signs, is right in 65.1% of cases, and the right sign is among its first five in 85.2%. It reports high confidence at about one place in three, and those guesses are right 97% of the time, or 81% in words that occur on no other stone.
 
 ## Reading the large script
 
-Three stones.
+The large-script model was tested on three stones.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/large-dark.svg">
   <img src=".github/assets/large-light.svg" alt="Yelü Zhun 90.4% with the text known and 81.0% with no text given; Princess of Yongning 88.5% and 77.6%; Xiao Xiaozhong 69.7% and 48.9%." width="860">
 </picture>
 
-Together 86.4% with the text known and 74.7% with no text given. With the text of another line the reader gets 12.4%.
+Over all three stones the model reads 86.4% of signs correctly when the text is known and 74.7% when no text is given. With the text of another line its accuracy falls to 12.4%.
 
 ## Checking typed texts against the stone
 
