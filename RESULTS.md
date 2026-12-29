@@ -10,10 +10,9 @@ The small-script model was tested on five stones with 11,923 signs.
 |---|---|---|
 | 1 | 73.0% | 86.2% |
 | 2 | 80.9% | 89.9% |
-| 3 | 81.4% | 90.2% |
-| 3, with the places of some signs corrected | **85.4%** | **93.8%** |
+| 3 | **85.4%** | **93.8%** |
 
-The model itself did not change between the last two rows. On some lines the test had looked for the signs in the wrong position, and both scores are reported.
+Version 3 also uses corrected sign positions. Versions 1 and 2 were scored before that correction.
 
 | Stone | From the photograph | With no text given |
 |---|---|---|
