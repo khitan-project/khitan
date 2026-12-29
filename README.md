@@ -10,11 +10,11 @@ Khitan was the language of the Liao dynasty (907 to 1125). It was written in two
 
 | | |
 |---|---|
-| **92.3%** | of small-script signs read right on stones the models had never seen, with photograph and context together |
+| **92.3%** | of small-script signs in undamaged words read right on stones the models had never seen, with photograph and context together |
 | **93%** | on the two clearest of those stones with no text given at all, as with a newly found inscription |
 | **86.4%** | of large-script signs read right on unseen stones |
 | **97%** | right when the context model fills a hidden sign and says it is sure, which it is at one place in three |
-| **162** | places flagged where the photograph seems to show another sign than the typed text, in both scripts |
+| **162** | likely mistakes found in typed texts of both scripts, where the photograph seems to show another sign |
 | **100,000+** | carved signs located on photographs of rubbings from 34 stones |
 | **762** | tests of readings and sign values logged, 510 of them written down before anything was counted |
 

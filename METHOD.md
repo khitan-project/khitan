@@ -13,7 +13,7 @@ A value that passes is a working value. It is in use, not proven.
 ## Scoring a model
 
 1. **Unseen stones.** The test stones are never used for training or for choosing settings.
-2. **One score for each version,** after the recipe is written down.
+2. **One score for each version,** after the recipe is written down. If a fault in the test itself is found later, both scores are given.
 3. **A control with the wrong text.** It shows how much of a score could come from the method and not from the stone.
-4. **Blind checks of its suggestions.** When a model thinks a typed sign is wrong, the photograph is looked at again without knowing which sign was typed, mixed with items whose answer is known.
+4. **Blind checks of its suggestions.** When a model thinks a typed sign is wrong, a separate automatic check looks at the photograph without knowing which sign was typed, on a list mixed with items whose answer is known.
 5. **A guess is never a reading.** Nothing a model says goes into a text by itself.

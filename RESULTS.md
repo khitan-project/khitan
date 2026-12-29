@@ -48,11 +48,11 @@ Together 86.4% with the text known and 74.7% with no text given. With the text o
 
 ## Checking typed texts against the stone
 
-The models flagged 162 places, 126 in the small script and 36 in the large, where the photograph seems to show another sign than the typed text. Each was looked at again without knowing which sign had been typed, mixed with places of known answer. On those, the check was right about 96% of the time. The places wait for review; nothing is changed by the models themselves.
+The models raised places where the photograph seems to show another sign than the typed text. A separate automatic check then went over them blind, mixed with places of known answer, and 162 stand: 126 in the small script and 36 in the large. Where that check gave a firm answer on the known places, it was right about 96% of the time. The 162 are likely mistakes, not proven ones, and wait for review.
 
 ## What these numbers cannot show
 
-- They compare the models with typed texts, and typed texts have mistakes of their own. The large-script texts were mostly typed within the project.
+- They compare the models with typed texts, and typed texts have mistakes of their own. The large-script texts were mostly typed by software.
 - With no text given, 67% of small-script words are cut in the right place.
 - The columns of a new stone are marked by hand.
 - The scores say how well signs are recognised, not what the words mean.
