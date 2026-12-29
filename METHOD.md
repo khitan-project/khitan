@@ -17,3 +17,5 @@ A value that passes becomes a working value.
 3. **A control with the wrong text.** It shows how much of a score could come from the method and not from the stone.
 4. **Blind checks of its suggestions.** When a model thinks a typed sign is wrong, a separate automatic check looks at the photograph without knowing which sign was typed, on a list mixed with items whose answer is known.
 5. **The stone decides.** A model points to a place; the photograph settles it.
+
+The project uses frontier models in its analyses and checks; the authors are responsible for the results.
