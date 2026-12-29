@@ -1,0 +1,19 @@
+name: Correction or source
+description: Report an error on a page, or point to a publication or inscription
+title: "Correction: "
+labels: ["correction"]
+assignees: ["JonusGold", "DenC-dev"]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Page or inscription
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Correction or source
+      description: Please give the publication and page number where there is one.
+    validations:
+      required: true
