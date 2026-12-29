@@ -1,26 +1,31 @@
-# From stone to reading
+# Method
 
 <img src=".github/assets/signs.jpg" alt="Sixteen Khitan small-script signs, white on black, cut from a stone rubbing" width="100%">
 
 <sub>Sixteen signs from the epitaph of Empress Xuanyi, carved in 1101. Rubbing: Harvard-Yenching Library, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</sub>
 
-A Khitan epitaph usually reaches us as a rubbing, a sheet of paper pressed against the stone and inked. Before anyone can say what it means, someone has to settle which signs are on it. We work in that order.
+The project works in two stages. The first establishes which signs are carved on a stone. The second tests proposed sound values and readings for those signs.
 
-## Reading the stone
+## Sign recognition
 
-Our models learn from photographs of rubbings, and we test them on stones that were set aside before training began. Each version gets a single score there. When we found that the test had been looking for some signs in the wrong place, we corrected it and kept both numbers.
+Computer vision models are trained to recognise Khitan signs in photographs of ink rubbings. Their accuracy is measured on stones that were excluded from training, five in the small script and three in the large script. The evaluation includes:
 
-A good score could still be luck, or the model leaning on the text it was given. So we hand it the text of a different line and let it try just as hard. The small-script reader drops from 85.4% to 11.4%.
+- **A control with the wrong text.** The model is given the text of a different line from the same stone and the same freedom to place it. In the small script, accuracy falls from 85.4% to 11.4%, which shows that the result depends on the carved signs and not on the supplied text.
+- **A test with no text.** The model has to locate the words and signs itself, as it would on a newly discovered inscription.
+- **Full reporting.** If a fault is found in the test procedure, the scores before and after the correction are both given.
 
-The same models read typed transcriptions back against the stone. Where the two disagree, a second check looks at the photograph without knowing which sign was typed. Its list is seeded with places whose answer we already know, which tells us how far to trust it.
+The models are also used to compare typed transcriptions with the stones. Where a model and a transcription disagree, a second automatic check examines the photograph without being told which sign was typed. Items with known answers are included in order to estimate its error rate.
 
-## Giving a sign a sound
+## Sound values and readings
 
-A new sound value starts in the library. Scholars have been working on Khitan for a century, and when a reading is already in print, the credit is theirs.
+Each proposed value is first compared with the published literature, and existing readings are credited to their authors. New proposals are tested in four steps:
 
-If nobody has proposed it, we write down the question, and what would count as an answer, before looking at the evidence. That page gets a dated fingerprint, so it can't quietly change later. The method then has to recover sounds that are already settled before we try it on an open one, using texts that played no part in suggesting the idea.
+1. The hypothesis, the test and the decision rule are recorded before the data are examined.
+2. The method is calibrated on signs whose values are already established.
+3. The proposal is evaluated on texts that were not used to develop it.
+4. The result is entered in a shared ledger, whether or not it supports the proposal, and significance is corrected for multiple testing.
 
-The ledger now holds 762 tests, 510 of them written down beforehand. The failures stay in it. With enough tries something will always look like a pattern, so every new result is weighed against all the others.
+The ledger currently contains 762 tests, of which 510 were preregistered. Values that pass are adopted as working values.
 
 ---
 
