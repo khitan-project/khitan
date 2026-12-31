@@ -15,6 +15,7 @@ Khitan was the language of the Liao dynasty (907 to 1125). It was written in two
 | **86.4%** | of large-script signs read right on unseen stones |
 | **97%** | right when the context model fills a hidden sign and says it is sure, which it is at one place in three |
 | **162** | likely mistakes found in typed texts of both scripts, where the photograph seems to show another sign |
+| **81.5%** | of 200 signs named right by our reader from the photograph alone; the best of three general AI models named 33% |
 | **100,000+** | carved signs located on photographs of rubbings from 34 stones |
 | **762** | tests of readings and sign values logged, 510 of them written down before anything was counted |
 
@@ -22,10 +23,10 @@ Khitan was the language of the Liao dynasty (907 to 1125). It was written in two
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/coverage-dark.svg">
-  <img src=".github/assets/coverage-light.svg" alt="Signs in the public texts: 86.4% have a working sound, 4.5% are word signs without one, 9.1% have neither yet. Words in the texts we work on: 72% have a printed meaning, 12% follow from a known stem or spelling, 6% are our own inference, 10% are still unread." width="860">
+  <img src=".github/assets/coverage-light.svg" alt="Signs in the public texts: 91.3% have a working sound, 3.1% are word signs without one, 5.6% have neither yet. Words in the texts we work on: 72% have a printed meaning, 12% follow from a known stem or spelling, 6% are our own inference, 10% are still unread." width="860">
 </picture>
 
-191 of the 387 signs have a working sound value. The project is reading 38 epitaphs, about 44,650 undamaged words, and testing each proposed reading against printed editions and photographs of the stones.
+220 of the 387 signs have a working sound value, 29 more than on 29 December. The project is reading 38 epitaphs, about 44,650 undamaged words, and testing each proposed reading against printed editions and photographs of the stones.
 
 ## Sign Recognition
 

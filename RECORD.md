@@ -15,4 +15,13 @@ These are SHA-256 fingerprints of working files that are not public yet. A finge
 | Small-script reader, version 3 | `17b6fcd75c69b7020fa3bef5acce784e65bb8e866b573cf4d6a967ce98134554` |
 | Large-script reader, version 1 | `5a1d7b7d36648500e98ae2a4bd10c3d60e455cd7d5c383cea57d9f59a95c5253` |
 
+## 31 December 2026
+
+| File | SHA-256 |
+|---|---|
+| Sounds proposed for small-script signs, with the evidence | `1f65a712abf31c4b7c9c5f60a4d3644aa55b8e4fdc611ade61982e636d3d35b0` |
+| Note on the source of one line of an epitaph | `a108a0dd0dc9b2556e4d1da6b53393871dc77a84835eb44d8ccf5114feba201a` |
+| Table of the word endings | `ad7a3e2847fe63a9422593706c4f02ae24f14bf710105a6371dc0da1f0113768` |
+| Spellings that the photographs show differently | `f70227c2ea0e50a6f6b9b3eeef14feef60d6dee8edfa3dcf7d9ac38b9a9fcfe3` |
+
 New entries are added below older ones. Old entries are never changed.
