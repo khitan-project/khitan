@@ -58,7 +58,7 @@ Our reader also saw the signs around the marked one, as the others did. With eve
 
 ## Sound Values
 
-On 30 and 31 December, 29 of the 387 small-script signs that had no working sound were given one, so 220 now have a value. They cover 91.3% of the signs in the public texts, up from 86.4%. In the texts we work on, every sign of a word can be sounded in 73.5% of the words, up from 68.0%. In six of the signs a vowel is still open, and words with those signs are not counted. Most of these sounds were first proposed in print by other scholars; what is added is the evidence for and against each one.
+On 30 and 31 December, 26 of the 387 small-script signs that had no working sound were given one, so 217 now have a value. They cover 91.2% of the signs in the public texts, up from 86.4%. In the texts we work on, every sign of a word can be sounded in 73.2% of the words, up from 68.0%. In six of the signs a vowel is still open, and words with those signs are not counted. Most of these sounds were first proposed in print by other scholars; what is added is the evidence for and against each one. Every sound is now graded: 95 of the 217 are well supported, and 34.7% of the words are written wholly with such signs.
 
 ## Related Languages
 
