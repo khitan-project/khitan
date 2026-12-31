@@ -10,7 +10,7 @@ Contact: info@khitan.org
 - Built and trained its own computer vision models for both Khitan scripts. They let the project check published transcriptions against the stones themselves, sign by sign, at a scale that would take years by hand.
 - Small script: on five stones the model had never seen, its first guess is right for 85.4% of signs, and the right sign is among its first five for 93.8%. Joined with a second model that knows which signs usually stand together, it gets 92.3% of the signs in undamaged words.
 - Reading a stone with no text to help, as with a newly found one: 78.5% of signs right on the same five stones.
-- Names 81.5% of 200 signs right from their photographs, where the best of 3 frontier general models named 33%.
+- Names 81.5% of 200 carved signs right from photographs, against 33% for the best of 3 frontier general models.
 - Large script: 86.4% of signs right on three stones the model had never seen, and 74.7% with no text to help.
 - Restores hidden signs from context: at one place in three the context model says it is sure, and there it is right 97% of the time (81% in words that no other stone has).
 - Found 162 likely mistakes in typed texts of both scripts, where the photograph seems to show another sign.
