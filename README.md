@@ -26,7 +26,7 @@ Khitan was the language of the Liao dynasty (907 to 1125). It was written in two
   <img src=".github/assets/coverage-light.svg" alt="Signs in the public texts: 91.4% have a working sound, 2.9% are word signs without one, 5.7% have neither yet. Words in the texts we work on: 72% have a printed meaning, 12% follow from a known stem or spelling, 6% are our own inference, 10% are still unread." width="860">
 </picture>
 
-223 of the 387 signs have a working sound value, 32 more than on 29 December. We grade how well each sound is supported: 106 are well supported so far. The project is reading 38 epitaphs, about 44,650 undamaged words, and testing each proposed reading against printed editions and photographs of the stones.
+223 of the 387 signs have a working sound value, 32 more than on 29 December. We grade how well each sound is supported: 114 are well supported so far. The project is reading 38 epitaphs, about 44,650 undamaged words, and testing each proposed reading against printed editions and photographs of the stones.
 
 ## Sign Recognition
 
