@@ -1,6 +1,6 @@
 # Results
 
-As of 29 December 2026. Every score is on stones the models never learned from. A sign counts as right when it matches the typed text.
+As of 31 December 2026. Every score is on stones the models never learned from. A sign counts as right when it matches the typed text.
 
 ## Small Script
 
@@ -43,6 +43,26 @@ The large-script model was tested on three stones.
 </picture>
 
 Over all three stones the model reads 86.4% of signs correctly when the text is known and 74.7% when no text is given. With the text of another line its accuracy falls to 12.4%.
+
+## Our Reader and General AI Models
+
+Three large general AI models and our small-script reader were given the same 200 signs from the five test stones and asked to name each one from its photograph. The general models also had a chart of all the signs and, in a second round, carved examples.
+
+| Reader | First guess right | In the top five |
+|---|---|---|
+| Our reader, version 3 | **81.5%** | **90%** |
+| Best general model, with carved examples | 33% | 55% |
+| The other two, with carved examples | 22.5% each | 44% each |
+
+Our reader also saw the signs around the marked one, as the others did. With everything but the marked sign hidden it named 74%.
+
+## Sound Values
+
+On 30 and 31 December, 29 of the 387 small-script signs that had no working sound were given one, so 220 now have a value. They cover 91.3% of the signs in the public texts, up from 86.4%. In the texts we work on, every sign of a word can be sounded in 73.5% of the words, up from 68.0%. In six of the signs a vowel is still open, and words with those signs are not counted. Most of these sounds were first proposed in print by other scholars; what is added is the evidence for and against each one.
+
+## Related Languages
+
+Khitan is related to Mongolic, so we tested whether Mongolic words can give back the sound of a hidden sign. They cannot by themselves. The sounds of 101 known signs were hidden and guessed from Mongolic words of the same meaning. The method answered for 46 signs and was right for 6, or 13%, where 60% had been set as the mark beforehand. With the meanings shuffled it was right for 1.7%, so the relationship shows, but too faintly to read a sign by.
 
 ## Transcription Errors
 
