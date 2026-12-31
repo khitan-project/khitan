@@ -15,7 +15,7 @@ Contact: info@khitan.org
 - Restores hidden signs from context: at one place in three the context model says it is sure, and there it is right 97% of the time (81% in words that no other stone has).
 - Found 162 likely mistakes in typed texts of both scripts, where the photograph seems to show another sign.
 - Located more than 100,000 carved signs on photographs of rubbings from 34 stones.
-- Gives 217 of the 387 small-script signs a working sound value, covering about 91% of the signs in the texts.
+- Gives 223 of the 387 small-script signs a working sound value, covering about 92% of the signs in the texts.
 - Brings 38 epitaphs together in one place, most of them dated between 1053 and 1176, among them those of Emperor Daozong and Empress Xuanyi. On 11 of the stones, visitors can read a passage word by word.
 
 ## Evaluation
