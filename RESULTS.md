@@ -46,7 +46,7 @@ Over all three stones the model reads 86.4% of signs correctly when the text is 
 
 ## Our Reader and General AI Models
 
-Three large general AI models and our small-script reader were given the same 200 signs from the five test stones and asked to name each one from its photograph. The general models also had a chart of all the signs and, in a second round, carved examples.
+3 frontier general models and our small-script reader were given the same 200 signs from the five test stones and asked to name each one from its photograph. The general models also had a chart of all the signs and, in a second round, carved examples.
 
 | Reader | First guess right | In the top five |
 |---|---|---|
@@ -54,7 +54,7 @@ Three large general AI models and our small-script reader were given the same 20
 | Best general model, with carved examples | 33% | 55% |
 | The other two, with carved examples | 22.5% each | 44% each |
 
-Our reader also saw the signs around the marked one, as the others did. With everything but the marked sign hidden it named 74%.
+Our reader also saw the signs around the marked one, as the others did. With everything but the marked sign hidden it named 74%. The signs had been located beforehand with our model and the known text, and every reader saw the same pictures.
 
 ## Sound Values
 
